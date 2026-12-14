@@ -141,17 +141,8 @@ developers:
 
 ## Contributing
 
-Contributions are appreciated.  Contributors agree to abide by the [Code of
-Conduct](CODE_OF_CONDUCT.md).
-If this is your first time contributing to a Free and Open Source Software
-project, consider reading [How to Contribute to Open
-Source](https://opensource.guide/how-to-contribute/)
-in the Open Source Guides.
-
-If the desired change is large, complex, backwards-incompatible, can have
-significantly differing implementations, or may not be in scope for this
-project, opening an issue before writing the code can avoid frustration and
-save a lot of time and effort.
+Contributions are welcome.  See the [Contributing Guidelines](CONTRIBUTING.md)
+and [Code of Conduct](CODE_OF_CONDUCT.md).
 
 
 ## License
