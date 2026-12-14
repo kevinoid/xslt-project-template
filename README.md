@@ -142,8 +142,8 @@ developers:
 ## Contributing
 
 Contributions are appreciated.  Contributors agree to abide by the [Contributor
-Covenant Code of
-Conduct](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html).
+Covenant Code of Conduct, version
+3.0](https://www.contributor-covenant.org/version/3/0/).
 If this is your first time contributing to a Free and Open Source Software
 project, consider reading [How to Contribute to Open
 Source](https://opensource.guide/how-to-contribute/)
